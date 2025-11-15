@@ -1,0 +1,5 @@
+{
+  "name": "Complicated Leave Meeting",
+  "description": "A satirical application simulating a complex process for leaving a virtual meeting. Users must justify their departure and face a vote from their peers before being allowed to leave.",
+  "requestFramePermissions": []
+}
